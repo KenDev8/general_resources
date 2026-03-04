@@ -1,0 +1,48 @@
+{
+    "workbench.colorTheme": "Gruvbox Dark Medium",
+    "dotnet.codeLens.enableReferencesCodeLens": false,
+    "vstuc.enableCodeModel": false,
+    "todo-tree.highlights.customHighlight": {
+
+        "BUG": {
+            "icon": "bug",
+            "background": "#d43737"
+        },
+        "TODO": {
+            "icon": "checklist",
+            "background": "#37d461"
+        },
+        "FIXME": {
+            "icon": "flame",
+            "background": "#d4a737"
+        },
+        "||": {
+            "background": "#d1030300"
+        },
+        "[private]": {
+            "icon": "lock",
+            "background": "#6e37d4"
+        },
+        "[public]": {
+            "icon": "globe",
+            "background": "#3790d4"
+        }
+    },
+    "todo-tree.general.tagGroups": {
+
+    },
+    "todo-tree.general.tags": [
+        "BUG",
+        "TODO",
+        "FIXME",
+        "||",
+        "[private]",
+        "[public]"
+    ],
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    }
+}
